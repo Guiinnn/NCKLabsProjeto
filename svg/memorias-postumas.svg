@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320">
+  <defs>
+    <clipPath id="ov"><ellipse cx="120" cy="160" rx="104" ry="144"/></clipPath>
+    <clipPath id="ar"><path d="M60 272V152a60 60 0 0 1 120 0v120z"/></clipPath>
+    <pattern id="hx" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="5" stroke="#3a2f22" stroke-width=".6" opacity=".3"/></pattern>
+  </defs>
+  <g clip-path="url(#ov)">
+    <rect width="240" height="320" fill="#e3d4b0"/>
+    <rect width="240" height="320" fill="url(#hx)" opacity=".4"/>
+    <g clip-path="url(#ar)">
+      <rect x="60" y="92" width="120" height="180" fill="#f2e6c8"/>
+      <g stroke="#8a7450" stroke-width=".5" opacity=".26" fill="none"><path d="M60 106h120M60 118h120"/></g>
+      <g fill="#2a2219">
+        <path d="M118 176C110 156 92 142 78 146c-11 3-9 19 4 27-13 7-15 22-3 26 13 5 30-9 39-23Z"/>
+        <path d="M122 176c8-20 26-34 40-30 11 3 9 19-4 27 13 7 15 22 3 26-13 5-30-9-39-23Z"/>
+        <ellipse cx="120" cy="178" rx="3.2" ry="18"/>
+      </g>
+      <g stroke="#2a2219" stroke-width="1" fill="none">
+        <path d="M118 162c-4-7-9-11-14-12M122 162c4-7 9-11 14-12"/>
+      </g>
+      <g fill="#efe2c2" stroke="#2b241a" stroke-width="1.2">
+        <path d="M74 238l46-8v32l-46 10Z"/>
+        <path d="M166 238l-46-8v32l46 10Z"/>
+      </g>
+      <g stroke="#8a7450" stroke-width=".6" opacity=".5" fill="none">
+        <path d="M84 242l26-5M84 250l26-5M84 258l26-5M84 266l26-5"/>
+        <path d="M156 242l-26-5M156 250l-26-5M156 258l-26-5M156 266l-26-5"/>
+      </g>
+    </g>
+    <path d="M60 272V152a60 60 0 0 1 120 0v120" fill="none" stroke="#2b241a" stroke-width="2"/>
+    <path d="M50 272H190" stroke="#2b241a" stroke-width="2.6" fill="none"/>
+    <path d="M45 279H195" stroke="#8a7450" stroke-width=".7" opacity=".5" fill="none"/>
+  </g>
+  <ellipse cx="120" cy="160" rx="104" ry="144" fill="none" stroke="#b08d57" stroke-width="2.5"/>
+  <ellipse cx="120" cy="160" rx="96" ry="136" fill="none" stroke="#b08d57" stroke-width=".8" opacity=".7"/>
+</svg>

@@ -1,13 +1,11 @@
 /* ==========================================================================
    Converse com Machado — assistente de estudos
-   Por enquanto, as respostas vêm do próprio conteúdo do site (documento-base).
-   Para ligar um serviço de inteligência artificial de verdade, preencha ENDPOINT
-   com o endereço de um back-end que receba { pergunta } e devolva { resposta }.
+   As respostas são geradas pelo endpoint /api/pergunta.
    ========================================================================== */
 (function () {
   "use strict";
 
-  var ENDPOINT = ""; // ex.: "https://seu-servidor.exemplo/api/pergunta"
+  var ENDPOINT = "/api/pergunta";
 
   var MSG_ERRO = "Não foi possível responder neste momento. Tente reformular a pergunta ou consulte a página de obras e as referências do site.";
 

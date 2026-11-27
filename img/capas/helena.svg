@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320">
+  <defs>
+    <clipPath id="ov"><ellipse cx="120" cy="160" rx="104" ry="144"/></clipPath>
+    <clipPath id="ar"><path d="M60 272V152a60 60 0 0 1 120 0v120z"/></clipPath>
+    <pattern id="hx" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="5" stroke="#3a2f22" stroke-width=".6" opacity=".3"/></pattern>
+  </defs>
+  <g clip-path="url(#ov)">
+    <rect width="240" height="320" fill="#e3d4b0"/>
+    <rect width="240" height="320" fill="url(#hx)" opacity=".4"/>
+    <g clip-path="url(#ar)">
+      <rect x="60" y="92" width="120" height="180" fill="#f2e6c8"/>
+      <g stroke="#8a7450" stroke-width=".5" opacity=".26" fill="none"><path d="M60 104h120M60 114h120"/></g>
+      <path d="M60 192q30-12 60-4t60-6v90H60Z" fill="#dcc9a2"/>
+      <g fill="#efe2c2" stroke="#2b241a" stroke-width="1.2">
+        <path d="M70 178l50-26 50 26Z"/>
+        <rect x="78" y="178" width="84" height="64"/>
+      </g>
+      <g fill="#2a2219" opacity=".85">
+        <rect x="87" y="188" width="12" height="18"/>
+        <rect x="121" y="188" width="12" height="18"/>
+        <rect x="109" y="208" width="22" height="34"/>
+      </g>
+      <g stroke="#2b241a" stroke-width="1" fill="none">
+        <path d="M78 178h84M70 178h100"/>
+        <path d="M93 188v18M87 197h12M127 188v18M121 197h12"/>
+      </g>
+      <g stroke="#3a2f22" stroke-width="1.1" fill="none">
+        <path d="M66 240v-20M66 226c-5-5-10-6-14-4M66 222c5-5 10-6 14-4"/>
+        <path d="M176 242v-16M176 230c-5-4-9-5-13-3M176 226c5-4 9-5 13-3"/>
+      </g>
+      <g stroke="#2b241a" stroke-width="1.2" fill="none">
+        <path d="M60 244h120M60 252h120"/>
+        <path d="M74 244v8M92 244v8M148 244v8M166 244v8"/>
+      </g>
+    </g>
+    <path d="M60 272V152a60 60 0 0 1 120 0v120" fill="none" stroke="#2b241a" stroke-width="2"/>
+    <path d="M50 272H190" stroke="#2b241a" stroke-width="2.6" fill="none"/>
+    <path d="M45 279H195" stroke="#8a7450" stroke-width=".7" opacity=".5" fill="none"/>
+  </g>
+  <ellipse cx="120" cy="160" rx="104" ry="144" fill="none" stroke="#b08d57" stroke-width="2.5"/>
+  <ellipse cx="120" cy="160" rx="96" ry="136" fill="none" stroke="#b08d57" stroke-width=".8" opacity=".7"/>
+</svg>
